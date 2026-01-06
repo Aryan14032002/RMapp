@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Leads</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="today.css">
+</head>
+
+<body>
+
+<!-- LOADER -->
+<div class="loader-overlay" id="loader">
+  <div class="spinner"></div>
+</div>
+
+<!-- BACKGROUND LAYER -->
+<div class="bg-layer"></div>
+
+<!-- FIXED TOP SECTION -->
+<div class="fixed-top">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="title-section">
+      <h2 class="page-title">My Tasks</h2>
+      <p id="date" class="page-date"></p>
+    </div>
+    <img src="web-logo.png" class="logo" alt="Logo">
+  </div>
+
+  <!-- SEARCH + NEW LEAD -->
+  <div class="search-wrap">
+    <input type="text" id="search" placeholder="Search...">
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdkgZxRO-QlZaaS7D8v0I7EsEKaQDSzbHwxhVFkWKMvIhOGGw/viewform">
+      <button class="new-lead-btn">NEW LEAD</button>
+    </a>
+  </div>
+
+  <!-- 🔹 RM / SALESPERSON TAB BAR (NEW) -->
+  <div class="sales-switch" id="salesSwitch">
+    <button class="sales-tab active" data-mode="YOUR_WORK">
+      Your Work
+    </button>
+    <!-- Dynamic SM tabs will be injected here by JS -->
+  </div>
+
+  <!-- FILTER STRIP -->
+  <div class="filter-strip">
+
+    <select id="dateFilter" class="filter-box">
+      <option value="all">All Work</option>
+      <option value="today">Today</option>
+      <option value="pending">Pending</option>
+    </select>
+
+    <select id="stageFilter" class="filter-box">
+      <option value="">All Stages</option>
+      <option value="Connect & Fix Appointment">Connect & Fix Appointment</option>
+      <option value="Intro Meeting">Intro Meeting</option>
+      <option value="1st Meeting">1st Meeting</option>
+      <option value="2nd Meeting">2nd Meeting</option>
+      <option value="3rd Meeting">3rd Meeting</option>
+      <option value="4th Meeting">4th Meeting</option>
+      <option value="5th Meeting">5th Meeting</option>
+      <option value="6th Meeting">6th Meeting</option>
+      <option value="7th Meeting">7th Meeting</option>
+      <option value="8th Meeting">8th Meeting</option>
+      <option value="9th Meeting">9th Meeting</option>
+      <option value="10th Meeting">10th Meeting</option>
+    </select>
+
+    <a href="https://docs.google.com/forms/d/14H3qkLVigG18GVMhcIqGb0PrR2hk3C5L9EHHDKxbqD0/viewform?edit_requested=true">
+      <button class="ser-req-btn">Service Request</button>
+    </a>
+
+  </div>
+</div>
+
+<!-- SCROLLABLE LIST AREA -->
+<div class="list-wrapper">
+  <div class="pull-indicator" id="pullText"></div>
+  <div id="list"></div>
+</div>
+
+<script src="today.js" defer></script>
+</body>
+</html>
